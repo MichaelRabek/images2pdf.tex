@@ -1,0 +1,15 @@
+*.aux
+*.log
+*.out
+*.pdf
+*.fls
+*.fdb_latexmk
+*.bbl
+*.bcf
+*.blg
+*.idx
+*.ilg
+*.ind
+*.markdown.in
+*.markdown.lua
+*.run.xml
